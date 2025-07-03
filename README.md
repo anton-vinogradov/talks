@@ -2,6 +2,7 @@
 Jun 5, 2025  
 **TechLead Conf**  
 [Почему нас бесит код-ревью и как с этим бороться?](https://techleadconf.ru/2025/abstracts/15265)  
+[Video](https://www.youtube.com/watch?v=uOCD1kz7b7o)
 
 Sep 8, 2024  
 **SmartData**  
