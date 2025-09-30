@@ -73,7 +73,7 @@ September 11, 2018
 [ДатаГрид не горит!](https://t.me/unignitable_datagrid)
 
 ## Articles
-Habrahabr [blog](https://habr.com/ru/users/randoom/posts/)
+Habrahabr [blog](https://habr.com/ru/users/randoom/articles/)
 
 ## Conference committee/volunteering
 
