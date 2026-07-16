@@ -3,7 +3,7 @@
 Engineer working on distributed databases, storage and infrastructure.
 A list of my public talks, podcasts, articles and community work.
 
-[GitHub](https://github.com/anton-vinogradov) · [Habr](https://habr.com/ru/users/randoom/articles/) · [Telegram](https://t.me/unignitable_datagrid)
+[GitHub](https://github.com/anton-vinogradov) · [Habr](https://habr.com/ru/users/randoom/articles/)
 
 ## Talks
 
@@ -33,10 +33,6 @@ A list of my public talks, podcasts, articles and community work.
 - [Back to the future of the Apache Ignite](https://youtu.be/TJ2hs6ETwgw)
 - [База данных от Apple, FoundationDB](https://youtu.be/LkGNUSFU3Ls)
 - [Топим лёд! Смотрим на Snowflake глазами разработчиков Ignite](https://youtu.be/d4VYOlx3fVw)
-
-## Channels
-
-[ДатаГрид не горит!](https://t.me/unignitable_datagrid)
 
 ## Articles
 
