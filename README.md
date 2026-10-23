@@ -9,6 +9,7 @@ A list of my public talks, podcasts, articles and community work.
 
 | Date | Event | Talk | Video |
 | --- | --- | --- | --- |
+| Oct 21, 2026 | Platform V Webinar | [Событийная архитектура 2026: от Apache Kafka к управляемым событиям с ИИ-агентами](https://platformv.sbertech.ru/events/sobytijnaya-arhitektura-2026-ot-apache-kafka-k-upravlyaemym-sobytiyam-s-ii-agentami) | [Video](https://rutube.ru/video/3fd5c93b513396986df201b4df86f594/) |
 | Jun 5, 2025 | TechLead Conf | [Почему нас бесит код-ревью и как с этим бороться?](https://techleadconf.ru/2025/abstracts/15265) | [Video](https://www.youtube.com/watch?v=uOCD1kz7b7o) |
 | Sep 8, 2024 | SmartData | [Почему Kafka тормозит в продакшене и как это исправить с помощью kTLS?](https://smartdataconf.ru/talks/534c2283c5ec44a1b599d9b33c32d163/) | [Video](https://youtu.be/AE9cl_IVUBs) |
 | Nov 28, 2023 | Highload++ | [Как вложиться в Open Source и не прогореть?](https://highload.ru/moscow/2023/abstracts/10696) | [Video](https://youtu.be/_yrHoRRQcMs) |
